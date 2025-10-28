@@ -1,0 +1,27 @@
+.balance-card {
+    border: none;
+    overflow: hidden;
+    border-radius: 5px;
+    background-color: white;
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        padding: 15px;
+        background-color: #941616;
+    }
+
+    &__content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        padding: 15px;
+        overflow: hidden;
+        border-bottom-left-radius: 5px;
+        border-bottom-right-radius: 5px;
+        background-color: #ffffff;
+    }
+}
